@@ -14,6 +14,7 @@
 <p>Watering reminders are local notifications scheduled on your phone. No server is involved.</p>
 <h2>Plant identification</h2>
 <p>When you choose to identify a plant, the photo you take is sent once, over an encrypted connection, to our identification service (hosted by Supabase in the EU). It asks Pl@ntNet, a non-profit plant identification service, to name the plant; when Pl@ntNet is unsure, or names a plant the app doesn't know, the photo is also shown to Anthropic's Claude to check. The photo is used only to answer that request: we don't keep it, Pl@ntNet holds it only in memory during the identification, and Anthropic does not use it to train its models. No account, name or device identifier is sent with it.</p>
+<p>If the plant isn't in the app's guide yet, its name, a care sheet written from that name and a drawing of it are added to a shared catalogue in the app, so the next person can find it in Search. Your photo is never part of it, and nothing in the catalogue says who identified the plant.</p>
 
 <h2>Plant diagnosis</h2>
 <p>When you tap Diagnose on one of your plants, the photo you take is sent once, the same way, to our service, together with the plant's name, its care needs and how many days ago it was watered. Anthropic's Claude looks at it and suggests what may be wrong and what to do. As with identification, the photo is not kept, Anthropic does not use it to train its models, and no account, name or device identifier is sent. If you save the result, it stays in the app on your device.</p>
